@@ -7,7 +7,7 @@
 
 <div align="center">
 
-<img src="assets/banner.svg" alt="Balaji Arikicherla: AI & Data Science, Technology, Innovation" width="100%"/>
+<img src="assets/banner.svg?v=2" alt="Balaji Arikicherla: AI & Data Science, Technology, Innovation" width="100%"/>
 
 <br/>
 
