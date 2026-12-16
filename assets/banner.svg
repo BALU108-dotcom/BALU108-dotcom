@@ -1,68 +1,170 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="t d">
   <title id="t">Balaji Arikicherla</title>
   <desc id="d">AI and Data Science, Technology, Innovation</desc>
 
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#09090B"/>
-      <stop offset="0.55" stop-color="#151519"/>
-      <stop offset="1" stop-color="#241d12"/>
+      <stop offset="0.6" stop-color="#14121a"/>
+      <stop offset="1" stop-color="#1f1810"/>
     </linearGradient>
-    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="goldText" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF1C9"/>
+      <stop offset="0.45" stop-color="#E2BE76"/>
+      <stop offset="1" stop-color="#A47E38"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#C6A15B" stop-opacity="0"/>
       <stop offset="0.5" stop-color="#C6A15B"/>
       <stop offset="1" stop-color="#C6A15B" stop-opacity="0"/>
     </linearGradient>
-    <radialGradient id="glowGold" cx="0.85" cy="0.1" r="0.6">
-      <stop offset="0" stop-color="#C6A15B" stop-opacity="0.28"/>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#fff" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="horizon" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#C6A15B" stop-opacity="0.55"/>
       <stop offset="1" stop-color="#C6A15B" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glowViolet" cx="0.1" cy="0.95" r="0.55">
-      <stop offset="0" stop-color="#9370DB" stop-opacity="0.22"/>
+    <radialGradient id="violet" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#9370DB" stop-opacity="0.35"/>
       <stop offset="1" stop-color="#9370DB" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#F8F7F3" stroke-opacity="0.04" stroke-width="1"/>
-    </pattern>
+    <radialGradient id="gold" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#C6A15B" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#C6A15B" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+
+    <text id="nm" x="70" y="150" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="64" font-weight="800" textLength="800" lengthAdjust="spacingAndGlyphs">BALAJI ARIKICHERLA</text>
+    <clipPath id="nameClip"><use href="#nm"/></clipPath>
   </defs>
 
-  <rect width="1200" height="300" fill="url(#bg)"/>
-  <rect width="1200" height="300" fill="url(#grid)"/>
-  <rect width="1200" height="300" fill="url(#glowGold)"/>
-  <rect width="1200" height="300" fill="url(#glowViolet)"/>
+  <!-- background -->
+  <rect width="1200" height="330" fill="url(#bg)"/>
+  <ellipse cx="1000" cy="130" rx="330" ry="200" fill="url(#violet)"/>
+  <ellipse cx="260" cy="40" rx="300" ry="120" fill="url(#gold)" opacity="0.5"/>
 
-  <g fill="none" stroke="#C6A15B" stroke-opacity="0.35">
-    <circle cx="1040" cy="150" r="90"/>
-    <circle cx="1040" cy="150" r="130" stroke-opacity="0.18"/>
-    <circle cx="1040" cy="150" r="170" stroke-opacity="0.08"/>
+  <!-- perspective floor -->
+  <g stroke="#C6A15B" stroke-opacity="0.28" stroke-width="1">
+    <line x1="600" y1="240" x2="-600" y2="330"/>
+    <line x1="600" y1="240" x2="-300" y2="330"/>
+    <line x1="600" y1="240" x2="0" y2="330"/>
+    <line x1="600" y1="240" x2="300" y2="330"/>
+    <line x1="600" y1="240" x2="600" y2="330"/>
+    <line x1="600" y1="240" x2="900" y2="330"/>
+    <line x1="600" y1="240" x2="1200" y2="330"/>
+    <line x1="600" y1="240" x2="1500" y2="330"/>
+    <line x1="600" y1="240" x2="1800" y2="330"/>
+    <line x1="0" y1="248" x2="1200" y2="248"/>
+    <line x1="0" y1="260" x2="1200" y2="260"/>
+    <line x1="0" y1="276" x2="1200" y2="276"/>
+    <line x1="0" y1="297" x2="1200" y2="297"/>
+    <line x1="0" y1="324" x2="1200" y2="324"/>
   </g>
-  <g fill="#C6A15B">
-    <circle cx="1040" cy="60" r="4">
-      <animate attributeName="opacity" values="0.2;1;0.2" dur="3s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="1130" cy="150" r="3" fill="#9370DB">
-      <animate attributeName="opacity" values="1;0.2;1" dur="4s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="990" cy="228" r="3" fill="#3B9B78">
-      <animate attributeName="opacity" values="0.3;1;0.3" dur="3.5s" repeatCount="indefinite"/>
-    </circle>
+  <ellipse cx="600" cy="240" rx="520" ry="26" fill="url(#horizon)"/>
+  <rect x="0" y="239" width="1200" height="1.5" fill="url(#rule)"/>
+
+  <!-- orbit ring + travelling light -->
+  <ellipse cx="1010" cy="150" rx="150" ry="42" fill="none" stroke="#C6A15B" stroke-opacity="0.35" transform="rotate(-14 1010 150)"/>
+  <circle r="4.5" fill="#FFF1C9">
+    <animateMotion dur="7s" repeatCount="indefinite" path="M860,150 a150,42 0 1,0 300,0 a150,42 0 1,0 -300,0" rotate="0"/>
+  </circle>
+
+  <!-- ===== Cube A: gold (large) ===== -->
+  <ellipse cx="1010" cy="228" rx="85" ry="14" fill="#000" opacity="0.5" filter="url(#soft)"/>
+  <circle cx="1010" cy="150" r="95" fill="#C6A15B" opacity="0.22" filter="url(#blur)"/>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="1010,148;1010,134;1010,148" dur="5s" repeatCount="indefinite"/>
+    <polygon points="0,-70 60.6,-35 0,0 -60.6,-35" fill="#F1D79B"/>
+    <polygon points="-60.6,-35 0,0 0,70 -60.6,35" fill="#8C6D31"/>
+    <polygon points="0,0 60.6,-35 60.6,35 0,70" fill="#C6A15B"/>
+    <g fill="none" stroke="#FFF6DC" stroke-opacity="0.45" stroke-width="1.2" stroke-linejoin="round">
+      <polygon points="0,-70 60.6,-35 60.6,35 0,70 -60.6,35 -60.6,-35"/>
+      <polyline points="-60.6,-35 0,0 60.6,-35"/>
+      <line x1="0" y1="0" x2="0" y2="70"/>
+    </g>
   </g>
 
-  <text x="80" y="82" fill="#C6A15B" font-family="Consolas, Menlo, 'Courier New', monospace" font-size="15" letter-spacing="6">
-    AI &amp; DATA SCIENCE  |  TECHNOLOGY  |  INNOVATION
-  </text>
+  <!-- ===== Cube B: amethyst ===== -->
+  <ellipse cx="1128" cy="140" rx="50" ry="8" fill="#000" opacity="0.35" filter="url(#soft)"/>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="1128,78;1128,92;1128,78" dur="4.2s" repeatCount="indefinite"/>
+    <polygon points="0,-40 34.6,-20 0,0 -34.6,-20" fill="#C9B3F5"/>
+    <polygon points="-34.6,-20 0,0 0,40 -34.6,20" fill="#5B3FA0"/>
+    <polygon points="0,0 34.6,-20 34.6,20 0,40" fill="#9370DB"/>
+    <g fill="none" stroke="#F4EEFF" stroke-opacity="0.45" stroke-width="1" stroke-linejoin="round">
+      <polygon points="0,-40 34.6,-20 34.6,20 0,40 -34.6,20 -34.6,-20"/>
+      <polyline points="-34.6,-20 0,0 34.6,-20"/>
+      <line x1="0" y1="0" x2="0" y2="40"/>
+    </g>
+  </g>
 
-  <text x="80" y="165" fill="#F8F7F3" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="68" font-weight="700" letter-spacing="3">
-    BALAJI ARIKICHERLA
-  </text>
+  <!-- ===== Cube C: emerald ===== -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="900,205;900,193;900,205" dur="3.6s" repeatCount="indefinite"/>
+    <polygon points="0,-32 27.7,-16 0,0 -27.7,-16" fill="#8FE0BD"/>
+    <polygon points="-27.7,-16 0,0 0,32 -27.7,16" fill="#1F6B50"/>
+    <polygon points="0,0 27.7,-16 27.7,16 0,32" fill="#3B9B78"/>
+    <g fill="none" stroke="#E6FFF3" stroke-opacity="0.45" stroke-width="1" stroke-linejoin="round">
+      <polygon points="0,-32 27.7,-16 27.7,16 0,32 -27.7,16 -27.7,-16"/>
+      <polyline points="-27.7,-16 0,0 27.7,-16"/>
+      <line x1="0" y1="0" x2="0" y2="32"/>
+    </g>
+  </g>
 
-  <rect x="80" y="188" width="520" height="2" fill="url(#gold)"/>
+  <!-- ===== Cube D: copper (small) ===== -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="1150,235;1150,224;1150,235" dur="4.8s" repeatCount="indefinite"/>
+    <polygon points="0,-22 19,-11 0,0 -19,-11" fill="#E8B58F"/>
+    <polygon points="-19,-11 0,0 0,22 -19,11" fill="#7A4A2B"/>
+    <polygon points="0,0 19,-11 19,11 0,22" fill="#B8754B"/>
+  </g>
 
-  <text x="80" y="228" fill="#EEECE5" fill-opacity="0.85" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="22">
-    Building Intelligence. Engineering Innovation. Creating Tomorrow.
-  </text>
+  <!-- twinkling particles -->
+  <g fill="#F8F7F3">
+    <circle cx="640" cy="40" r="1.6"><animate attributeName="opacity" values="0.1;0.9;0.1" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="760" cy="95" r="1.4"><animate attributeName="opacity" values="0.8;0.1;0.8" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="880" cy="40" r="1.8"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="1180" cy="170" r="1.5"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="520" cy="30" r="1.3"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.8s" repeatCount="indefinite"/></circle>
+  </g>
 
-  <text x="80" y="268" fill="#8A8A8F" font-family="Consolas, Menlo, 'Courier New', monospace" font-size="13" letter-spacing="4">
-    LEARN • BUILD • INNOVATE • INSPIRE • GROW
-  </text>
+  <!-- label -->
+  <text x="72" y="78" fill="#C6A15B" font-family="Consolas, Menlo, 'Courier New', monospace" font-size="14" letter-spacing="5">AI &amp; DATA SCIENCE  |  TECHNOLOGY  |  INNOVATION</text>
+
+  <!-- 3D extruded name -->
+  <use href="#nm" x="14" y="18" fill="#000" opacity="0.5" filter="url(#soft)"/>
+  <use href="#nm" x="7.2" y="7.2" fill="#2a200f"/>
+  <use href="#nm" x="6.3" y="6.3" fill="#30250f"/>
+  <use href="#nm" x="5.4" y="5.4" fill="#372b11"/>
+  <use href="#nm" x="4.5" y="4.5" fill="#3e3113"/>
+  <use href="#nm" x="3.6" y="3.6" fill="#463716"/>
+  <use href="#nm" x="2.7" y="2.7" fill="#4e3e19"/>
+  <use href="#nm" x="1.8" y="1.8" fill="#57461c"/>
+  <use href="#nm" x="0.9" y="0.9" fill="#614f20"/>
+  <use href="#nm" fill="url(#goldText)"/>
+
+  <!-- moving shine across the letters -->
+  <g clip-path="url(#nameClip)">
+    <rect x="0" y="85" width="110" height="80" fill="url(#shine)" transform="skewX(-20)">
+      <animateTransform attributeName="transform" type="translate" values="-200,0;1000,0;1000,0" keyTimes="0;0.4;1" dur="5s" repeatCount="indefinite" additive="sum"/>
+    </rect>
+  </g>
+
+  <!-- gold rule + tagline -->
+  <rect x="72" y="182" width="560" height="2" fill="url(#rule)"/>
+  <text x="72" y="214" fill="#EEECE5" fill-opacity="0.9" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="21">Building Intelligence. Engineering Innovation. Creating Tomorrow.</text>
+
+  <!-- bottom strip -->
+  <text x="72" y="300" fill="#C9C6BD" font-family="Consolas, Menlo, 'Courier New', monospace" font-size="13" letter-spacing="5">LEARN • BUILD • INNOVATE • INSPIRE • GROW</text>
+
+  <!-- top edge highlight -->
+  <rect x="0" y="0" width="1200" height="2" fill="url(#rule)"/>
 </svg>
