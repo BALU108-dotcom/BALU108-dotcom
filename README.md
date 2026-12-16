@@ -1,16 +1,17 @@
 <!--
   GitHub profile README for BALU108-dotcom
-  Setup: create a PUBLIC repo named exactly "BALU108-dotcom", add this as README.md at the root.
+  Setup: PUBLIC repo named exactly "BALU108-dotcom" with this file as README.md
+  and the banner at assets/banner.svg.
   Search for "REPLACE_" to find the placeholders you still need to fill.
 -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:151519,100:C6A15B&height=220&section=header&text=BALAJI%20ARIKICHERLA&fontSize=46&fontColor=F8F7F3&fontAlignY=38&desc=AI%20%26%20Data%20Science%20%7C%20Technology%20%7C%20Innovation&descSize=16&descColor=EEECE5&descAlignY=60&animation=fadeIn" alt="Balaji Arikicherla banner" width="100%"/>
+<img src="assets/banner.svg" alt="Balaji Arikicherla: AI & Data Science, Technology, Innovation" width="100%"/>
 
-### *BUILDING INTELLIGENCE. ENGINEERING INNOVATION. CREATING TOMORROW.*
+<br/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=1200&color=C6A15B&center=true&vCenter=true&width=680&lines=Student.+Developer.+Creator.+Continuous+Learner.;B.Tech+Artificial+Intelligence+%26+Data+Science;Learn+with+Purpose.+Build+with+Passion.;Innovate+with+Intelligence.;Transforming+Ideas+Into+Intelligent+Experiences." alt="Typing animation"/></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=1200&color=C6A15B&center=true&vCenter=true&width=680&lines=Student.+Developer.+Creator.+Continuous+Learner.;B.Tech+Artificial+Intelligence+%26+Data+Science;Learn+with+Purpose.+Build+with+Passion.;Innovate+with+Intelligence.;Transforming+Ideas+Into+Intelligent+Experiences." alt="Student. Developer. Creator. Continuous Learner."/></a>
 
 <br/>
 
@@ -20,11 +21,11 @@
 [![LearnAI X 2.0](https://img.shields.io/badge/LearnAI_X_2.0-Live-09090B?style=for-the-badge&logo=rocket&logoColor=B8754B)](https://balu108-dotcom.github.io/LearnAI-X-2.0/)
 [![GBM InsightX](https://img.shields.io/badge/GBM_InsightX-Live-09090B?style=for-the-badge&logo=streamlit&logoColor=B77C91)](https://gbm-insightx-a3w3pevyzzcxsty8dy35tt.streamlit.app/)
 
-<img src="https://img.shields.io/badge/Open_to-Learning_%7C_Collaboration_%7C_Meaningful_Projects-C6A15B?style=flat-square&labelColor=09090B" alt="Open to"/>
+![Open to](https://img.shields.io/badge/Open_to-Learning_%7C_Collaboration_%7C_Meaningful_Projects-C6A15B?style=flat-square&labelColor=09090B)
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:C6A15B,100:09090B&height=2&section=header" width="100%" alt="divider"/>
+---
 
 ## ◆ ABOUT ME · *Beyond technology. Driven by curiosity.*
 
@@ -65,7 +66,7 @@ public class BalajiArikicherla {
 | 🎯 **My ambition** | Building useful technology experiences and growing into a capable professional |
 | 📫 **Open to** | Collaboration, knowledge sharing, and meaningful projects |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:C6A15B,100:09090B&height=2&section=header" width="100%" alt="divider"/>
+---
 
 ## ◆ WHAT I DO
 
@@ -112,7 +113,7 @@ Combining technical learning, content creation, and personal branding.
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:C6A15B,100:09090B&height=2&section=header" width="100%" alt="divider"/>
+---
 
 ## ◆ FEATURED PROJECT
 
@@ -153,7 +154,7 @@ flowchart LR
 
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:C6A15B,100:09090B&height=2&section=header" width="100%" alt="divider"/>
+---
 
 ## ◆ GBM · *GROW • BUILD • MASTER*
 
@@ -169,11 +170,13 @@ flowchart LR
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/GROW-C6A15B?style=for-the-badge&labelColor=09090B"/> <img src="https://img.shields.io/badge/BUILD-9370DB?style=for-the-badge&labelColor=09090B"/> <img src="https://img.shields.io/badge/MASTER-3B9B78?style=for-the-badge&labelColor=09090B"/>
+![GROW](https://img.shields.io/badge/GROW-C6A15B?style=for-the-badge&labelColor=09090B)
+![BUILD](https://img.shields.io/badge/BUILD-9370DB?style=for-the-badge&labelColor=09090B)
+![MASTER](https://img.shields.io/badge/MASTER-3B9B78?style=for-the-badge&labelColor=09090B)
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:C6A15B,100:09090B&height=2&section=header" width="100%" alt="divider"/>
+---
 
 ## ◆ TECHNICAL ARSENAL
 
@@ -217,7 +220,7 @@ flowchart LR
 ![Problem Solving](https://img.shields.io/badge/Problem_Solving-151519?style=flat-square&logoColor=C6A15B)
 ![Cloud Computing](https://img.shields.io/badge/Cloud_Computing-151519?style=flat-square&logoColor=C6A15B)
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:C6A15B,100:09090B&height=2&section=header" width="100%" alt="divider"/>
+---
 
 ## ◆ LEARNING LAB · *What I'm exploring right now*
 
@@ -241,7 +244,7 @@ flowchart LR
     F --> G["Intelligent<br/>Products"]
 ```
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:C6A15B,100:09090B&height=2&section=header" width="100%" alt="divider"/>
+---
 
 ## ◆ CERTIFICATION · *Progress made visible*
 
@@ -251,7 +254,7 @@ flowchart LR
 
 📚 Official learning resources: [FutureSkills Prime](https://www.futureskillsprime.in/) · [nasscom FutureSkills](https://futureskills.nasscom.in/)
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:C6A15B,100:09090B&height=2&section=header" width="100%" alt="divider"/>
+---
 
 ## ◆ THE PRINCIPLES BEHIND MY PROGRESS
 
@@ -268,7 +271,7 @@ flowchart LR
 
 > *Success is not built in a single moment. It is engineered through continuous learning, consistent effort, experimentation, and the courage to build something meaningful.*
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:C6A15B,100:09090B&height=2&section=header" width="100%" alt="divider"/>
+---
 
 ## ◆ GITHUB STATS
 
@@ -285,7 +288,7 @@ flowchart LR
 
 > Stats are generated live from public GitHub data.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:C6A15B,100:09090B&height=2&section=header" width="100%" alt="divider"/>
+---
 
 ## ◆ HOW WE CAN COLLABORATE
 
@@ -308,7 +311,7 @@ flowchart LR
 
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:C6A15B,100:09090B&height=2&section=header" width="100%" alt="divider"/>
+---
 
 <div align="center">
 
@@ -321,7 +324,5 @@ flowchart LR
 > *The journey doesn't end with an achievement. It begins with the next ambition.*
 
 **LEARN • BUILD • INNOVATE • INSPIRE • GROW**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C6A15B,50:151519,100:09090B&height=120&section=footer" alt="footer" width="100%"/>
 
 </div>
