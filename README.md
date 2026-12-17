@@ -16,8 +16,8 @@
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-09090B?style=for-the-badge&logo=linkedin&logoColor=C6A15B)](https://www.linkedin.com/in/balaji-arikicherla-508011339/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-09090B?style=for-the-badge&logo=googlechrome&logoColor=9370DB)](REPLACE_WITH_YOUR_PORTFOLIO_URL)
-[![Email](https://img.shields.io/badge/Email-Say_Hello-09090B?style=for-the-badge&logo=gmail&logoColor=3B9B78)](mailto:REPLACE_WITH_YOUR_EMAIL)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-09090B?style=for-the-badge&logo=googlechrome&logoColor=9370DB)](https://balu108-dotcom.github.io/balaji-portfolio/)
+[![Email](https://img.shields.io/badge/Email-Say_Hello-09090B?style=for-the-badge&logo=gmail&logoColor=3B9B78)](mailto:balajiarikicherla@gmail.com)
 [![LearnAI X 2.0](https://img.shields.io/badge/LearnAI_X_2.0-Live-09090B?style=for-the-badge&logo=rocket&logoColor=B8754B)](https://balu108-dotcom.github.io/LearnAI-X-2.0/)
 [![GBM InsightX](https://img.shields.io/badge/GBM_InsightX-Live-09090B?style=for-the-badge&logo=streamlit&logoColor=B77C91)](https://gbm-insightx-a3w3pevyzzcxsty8dy35tt.streamlit.app/)
 
